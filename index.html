@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPG Timer Quest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-wrapper">
+        <canvas id="game-canvas" width="800" height="400"></canvas>
+        <div class="timer-hud" id="timer-hud">
+            <span id="time-display">01:00</span>
+        </div>
+        <div class="controls">
+            <div class="input-group">
+                <label>時間設定</label>
+                <input type="number" id="minutes-input" min="1" max="99" value="1">
+                <span>:</span>
+                <input type="number" id="seconds-input" min="0" max="59" value="00">
+                <button id="set-time-btn" class="btn-sm">セット</button>
+            </div>
+            <div class="btn-group">
+                <button id="start-btn" class="btn">⚔️ 冒険開始</button>
+                <button id="pause-btn" class="btn" disabled>⏸ 休憩</button>
+                <button id="reset-btn" class="btn">🔄 やり直し</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
